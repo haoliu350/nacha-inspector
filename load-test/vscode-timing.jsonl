@@ -1,0 +1,7 @@
+{"time":"2026-12-28T22:43:14.129Z","ms":0,"event":"start","version":"1.151.1","bytes":410436100}
+{"time":"2026-12-28T22:43:14.138Z","ms":9,"event":"tab opened"}
+{"time":"2026-12-28T22:43:14.965Z","ms":835,"event":"vscode.open completed","durationMs":835,"tab":"inbound-2m.ach","editorLines":null}
+{"time":"2026-12-28T22:43:33.210Z","ms":0,"event":"start","version":"1.151.1","bytes":410436100}
+{"time":"2026-12-28T22:43:33.252Z","ms":42,"event":"tab opened"}
+{"time":"2026-12-28T22:43:34.119Z","ms":909,"event":"vscode.open completed","durationMs":908,"tab":"inbound-2m.ach","editorLines":null}
+{"time":"2026-12-28T22:43:34.522Z","ms":1312,"event":"inspector rendered","durationMs":403,"result":{"elapsedMs":339,"records":4320380,"entries":2000000,"batches":201}}

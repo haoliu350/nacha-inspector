@@ -1,0 +1,25 @@
+{
+  "origin": "031300012",
+  "destination": "021000021",
+  "originName": "TEST ORIGIN",
+  "destinationName": "TEST DESTINATION",
+  "date": "2026-12-28",
+  "modifier": "A",
+  "batches": [
+    {
+      "repeat": 30,
+      "kind": "payment",
+      "secs": [
+        "PPD",
+        "CCD",
+        "CTX"
+      ],
+      "entries": [
+        {
+          "repeat": 200,
+          "code": "22"
+        }
+      ]
+    }
+  ]
+}

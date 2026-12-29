@@ -1,0 +1,80 @@
+{
+  "name": "nacha-inspector",
+  "displayName": "NACHA Inspector",
+  "version": "0.14.0",
+  "publisher": "local-tools",
+  "description": "Generate synthetic NACHA files, inspect ACH fields and select their exact positions in the original record using Moov ACH.",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "nacha",
+        "extensions": [
+          ".ach",
+          ".nacha"
+        ],
+        "aliases": [
+          "NACHA",
+          "ACH"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "nacha.generate",
+        "title": "NACHA: Generate File"
+      },
+      {
+        "command": "nacha.inspect",
+        "title": "NACHA: Inspect File",
+        "icon": "$(open-preview)"
+      },
+      {
+        "command": "nacha.openLarge",
+        "title": "NACHA: Open Large File"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "nacha.inspect",
+          "when": "editorLangId == nacha",
+          "group": "navigation"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "nacha.inspect",
+          "when": "resourceExtname == .ach || resourceExtname == .nacha"
+        },
+        {
+          "command": "nacha.openLarge",
+          "when": "resourceExtname == .ach || resourceExtname == .nacha"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build": "tsc && cd ../nacha-engine && go build -trimpath -o ../nacha-extension/bin/nacha ./cmd/nacha && ../nacha-extension/bin/nacha codes > ../nacha-extension/out/codes.json",
+    "test": "node --test test/*.test.js",
+    "package": "vsce package --no-dependencies --allow-missing-repository --target darwin-arm64"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/vscode": "^1.95.0",
+    "@vscode/vsce": "^3.9.2",
+    "jsdom": "^26.1.0",
+    "typescript": "^5.9.3"
+  },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  }
+}

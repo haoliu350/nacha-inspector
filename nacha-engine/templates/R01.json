@@ -1,0 +1,10 @@
+{
+  "code": "R01",
+  "count": 100,
+  "originalODFI": "031300012",
+  "originalRDFI": "021000021",
+  "companyId": "1234567890",
+  "companyName": "TEST COMPANY",
+  "amountCents": 2500,
+  "date": "2026-12-28"
+}

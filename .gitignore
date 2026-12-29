@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+*.vsix
+.env
+.env.*
+*.ach
+*.nacha
+!nacha-engine/samples/100-returns.ach
+!nacha-engine/samples/100-nocs.ach
+!nacha-engine/samples/inspection-warnings.ach
+!load-test/adv-companion.ach
+/load-test/generating-*
+/nacha-engine/nacha

@@ -1,0 +1,14 @@
+{
+  "control": {
+    "id": "",
+    "batchCount": 1,
+    "blockCount": 1,
+    "entryAddendaCount": 2,
+    "entryHash": 46276020,
+    "totalDebit": 250000,
+    "totalCredit": 50000,
+    "lineNumber": 6
+  },
+  "entries": 2,
+  "valid": true
+}

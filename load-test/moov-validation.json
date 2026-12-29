@@ -1,0 +1,17 @@
+{
+  "addenda98": 250000,
+  "addenda99": 250000,
+  "control": {
+    "id": "",
+    "batchCount": 201,
+    "blockCount": 432038,
+    "entryAddendaCount": 4319973,
+    "entryHash": 8019974287,
+    "totalDebit": 5292428500,
+    "totalCredit": 1513193100,
+    "reserved": "",
+    "lineNumber": 4320377
+  },
+  "entries": 2000000,
+  "valid": true
+}

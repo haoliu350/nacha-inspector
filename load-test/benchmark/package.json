@@ -1,0 +1,9 @@
+{
+  "name": "nacha-local-benchmark",
+  "version":"0.0.1",
+  "publisher":"local-tools",
+  "engines":{"vscode":"^1.95.0"},
+  "activationEvents":["onStartupFinished"],
+  "capabilities":{"untrustedWorkspaces":{"supported":true}},
+  "main":"./benchmark.js"
+}

@@ -1,0 +1,55 @@
+{
+  "origin": "031300012",
+  "destination": "021000021",
+  "originName": "TEST ORIGIN",
+  "destinationName": "TEST DESTINATION",
+  "date": "2026-12-28",
+  "modifier": "A",
+  "batches": [
+    {
+      "repeat": 20,
+      "secs": [
+        "PPD",
+        "CCD",
+        "CTX",
+        "WEB",
+        "CIE",
+        "ATX",
+        "DNE",
+        "ENR",
+        "TRX",
+        "POS",
+        "MTE",
+        "SHR",
+        "ARC",
+        "BOC",
+        "POP",
+        "RCK",
+        "TEL",
+        "TRC",
+        "XCK",
+        "IAT"
+      ],
+      "kind": "return",
+      "entries": [
+        {
+          "code": "R01",
+          "repeat": 2
+        }
+      ]
+    },
+    {
+      "kind": "noc",
+      "repeat": 1,
+      "secs": [
+        "COR"
+      ],
+      "entries": [
+        {
+          "code": "C01",
+          "repeat": 2
+        }
+      ]
+    }
+  ]
+}

@@ -2,3 +2,4 @@ node_modules/
 out/
 bin/
 *.vsix
+!nacha-inspector-darwin-arm64-0.14.0.vsix
